@@ -1,0 +1,6 @@
+@AntreanKlinikOnline_HostAddress = http://localhost:5280
+
+GET {{AntreanKlinikOnline_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

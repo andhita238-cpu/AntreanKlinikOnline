@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AntreanKlinikClient/AntreanKlinikClient.csproj" Id="b2f41786-6508-48df-918f-601d359cb795" />
+  <Project Path="AntreanKlinikOnline/AntreanKlinikOnline.csproj" />
+</Solution>
